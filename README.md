@@ -1,6 +1,6 @@
 # US2Req: Transforming Agile User Stories into System Requirements with Small Open LLMs
 
-This repository contains the code for the paper **"Can small open LLMs transform user stories into system requirements? An empirical study of prompting, retrieval and fine-tuning"**. Five open instruction-tuned LLMs (2.6B–8.2B parameters), loaded in 4-bit on a single T4 GPU, transform an agile user story into one *"The system shall …"* requirement under five strategies: zero-shot (Z0), fixed five-shot (F5), retrieval-augmented five-shot (R5), quality-criteria prompting (Z1) and QLoRA fine-tuning (N1). Outputs are evaluated on in-source, source-disjoint held-out and human-audited gold test sets with reference-based, semantic and reference-free measures.
+This repository contains the code for the paper **"Can Small Open LLMs generalizable to Transform User Stories into System Requirements? An Empirical Study"**. Five open instruction-tuned LLMs (2.6B–8.2B parameters), loaded in 4-bit on a single T4 GPU, transform an agile user story into one *"The system shall …"* requirement under five strategies: zero-shot (Z0), fixed five-shot (F5), retrieval-augmented five-shot (R5), quality-criteria prompting (Z1) and QLoRA fine-tuning (N1). Outputs are evaluated on in-source, source-disjoint held-out and human-audited gold test sets with reference-based, semantic and reference-free measures.
 
 <div align="center">
   <img src='./figures/framework.png' align="center" width=800>
